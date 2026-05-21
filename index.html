@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación de Producto Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .loader {
+            border: 2px solid #f3f3f3;
+            border-top: 2px solid #ffffff;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .form-input {
+            width: 100%;
+            padding: 0.75rem 1.25rem;
+            border-radius: 0.75rem;
+            border: 1px solid #e5e7eb;
+            background-color: #f9fafb;
+            transition: all 0.2s;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #4f46e5;
+            ring: 2px;
+            ring-color: #4f46e5;
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-900">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-indigo-600">DigitalPro</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#inicio" class="text-gray-600 hover:text-indigo-600 px-3 py-2 rounded-md font-medium transition">Inicio</a>
+                        <a href="#servicios" class="text-gray-600 hover:text-indigo-600 px-3 py-2 rounded-md font-medium transition">Servicios</a>
+                        <a href="#contacto" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition shadow-md">Contactar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="gradient-bg text-white py-24 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
+                Transformamos ideas en productos digitales escalables.
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 text-indigo-100 max-w-3xl mx-auto font-light">
+                Diseñamos experiencias centradas en el usuario y negocios listos para crecer.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#servicios" class="bg-white text-indigo-600 px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition shadow-xl">Ver metodología</a>
+                <a href="#contacto" class="border-2 border-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-indigo-600 transition">Solicitar consultoría</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="servicios" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900">¿Cómo trabajamos?</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="p-8 bg-white border border-gray-100 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-search-plus text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Discovery</h3>
+                    <p class="text-gray-600">Investigación profunda para validar problemas reales antes de invertir.</p>
+                </div>
+                <div class="p-8 bg-white border border-gray-100 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-rocket text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">MVP Build</h3>
+                    <p class="text-gray-600">Lanzamiento ágil de la versión mínima viable para obtener feedback real.</p>
+                </div>
+                <div class="p-8 bg-white border border-gray-100 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Data Growth</h3>
+                    <p class="text-gray-600">Escalado basado en métricas de uso y objetivos clave de negocio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="bg-white rounded-[2.5rem] shadow-2xl overflow-hidden">
+                <div class="p-8 md:p-12">
+                    <div class="text-center mb-10">
+                        <span class="text-indigo-600 font-bold tracking-widest text-xs uppercase">Contacto Directo</span>
+                        <h2 class="text-3xl font-bold mt-2">Hablemos de tu proyecto</h2>
+                        <p class="text-gray-500 mt-4">Envía tus datos y automatizaremos el seguimiento.</p>
+                    </div>
+
+                    <!-- Formulario con IDs corregidos -->
+                  <form id="contactForm" class="space-y-5" action="https://script.google.com/macros/s/AKfycbzcilARRoknGIvy2gWKUidt9ormAkm9OsWBTjhMWAv9juQL80oqK7gMXfJaKtc9eumk1w/exec" method="POST">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div>
+            <label class="block text-sm font-semibold text-gray-700 mb-1">Nombre</label>
+            <input type="text" name="nombre" required placeholder="Tu nombre" class="form-input">
+        </div>
+        <div>
+            <label class="block text-sm font-semibold text-gray-700 mb-1">Correo Electrónico</label>
+            <input type="email" name="correo" required placeholder="tu@email.com" class="form-input">
+        </div>
+    </div>
+
+    <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Tipo de Proyecto</label>
+        <select name="tipo" class="form-input">
+            <option value="MVP">Desarrollo MVP</option>
+            <option value="Web">Página Web / App</option>
+            <option value="Consultoria">Consultoría Estratégica</option>
+            <option value="Otro">Otro</option>
+        </select>
+    </div>
+
+    <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Mensaje</label>
+        <textarea name="mensaje" rows="4" required placeholder="Cuéntanos un poco más..." class="form-input"></textarea>
+    </div>
+
+    <button type="submit" id="submitBtn" class="w-full bg-indigo-600 text-white font-bold py-4 rounded-xl hover:bg-indigo-700 transition shadow-lg flex items-center justify-center gap-3">
+        <span id="btnText">Enviar Propuesta</span>
+        <i class="fas fa-paper-plane text-sm"></i>
+    </button>
+</form>
+                    <!-- Feedback de Éxito -->
+                    <div id="successMessage" class="hidden text-center py-8">
+                        <div class="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-check text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">¡Datos Enviados!</h3>
+                        <p class="text-gray-600">La información ha sido enviada correctamente. En breve nos pondremos en contacto.</p>
+                        <button onclick="window.location.reload()" class="mt-8 text-indigo-600 font-semibold hover:underline">Enviar otro mensaje</button>
+                    </div>
+
+                    <!-- Feedback de Error -->
+                    <div id="errorMessage" class="hidden mt-6 p-4 bg-red-50 text-red-700 rounded-xl text-center border border-red-100">
+                        <i class="fas fa-exclamation-circle mr-2"></i> Hubo un problema al enviar los datos. Revisa tu conexión.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white py-12 border-t text-center">
+        <p class="text-gray-500 text-sm">© 2024 DigitalPro. Sistema de Captación Automatizado.</p>
+    </footer>
+
+   
+</body>
+</html>
